@@ -1,0 +1,19 @@
+{
+  "note": "Thử augmentation nâng cao gồm mosaic, chuyển màu hist và dán thêm person cho ảnh mô phỏng để tăng AP50 person.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "mosaic": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "hist",
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

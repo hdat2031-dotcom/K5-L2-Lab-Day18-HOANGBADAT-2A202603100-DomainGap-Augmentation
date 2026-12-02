@@ -1,0 +1,20 @@
+{
+  "note": "Giữ cấu hình thu5 nhưng bỏ bản sao offline trên synth để giữ tỉ lệ ảnh thật cao hơn và kiểm tra AP50.",
+  "real": 4,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3,
+    "scale": 0.4,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 0
+}

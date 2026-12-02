@@ -1,0 +1,79 @@
+{
+  "name": "thu2",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giảm ảnh mô phỏng từ 200 xuống 100 để kiểm tra tỉ lệ synth thấp hơn có giảm nhiễu domain gap không.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 81,
+  "labels": "3e9fc909adbb",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 23,
+        "tp": 8,
+        "fp": 7,
+        "ap50": 29.6,
+        "recall": 34.8,
+        "precision": 53.3
+      },
+      "car": {
+        "support": 106,
+        "tp": 65,
+        "fp": 10,
+        "ap50": 68.8,
+        "recall": 61.3,
+        "precision": 86.7
+      },
+      "all": {
+        "support": 129,
+        "tp": 73,
+        "fp": 17,
+        "ap50": 49.2,
+        "recall": 56.6,
+        "precision": 81.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

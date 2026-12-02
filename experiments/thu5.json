@@ -1,0 +1,25 @@
+{
+  "note": "Kết hợp lọc 100 ảnh synth ban ngày quang đãng, lặp ảnh thật 4 lần, aug đơn giản+nâng cao và train imgsz 640 mở khóa backbone.",
+  "real": 4,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3,
+    "scale": 0.4,
+    "mosaic": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "hist",
+    "paste_person": 2
+  },
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 0
+}
